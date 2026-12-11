@@ -1,0 +1,6 @@
+{
+  "name": "Amigos Planetas Studio",
+  "description": "Estúdio interativo para criar e gravar vídeos animados para o YouTube Kids com personagens amigáveis, texturas vibrantes e cenários mágicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
